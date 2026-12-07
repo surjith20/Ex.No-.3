@@ -3,7 +3,7 @@ Below is the **EX.NO.3 – Scenario-Based Report Development Utilizing Diverse P
 # **EX.NO.3 – SCENARIO-BASED REPORT DEVELOPMENT UTILIZING DIVERSE PROMPTING TECHNIQUES**
 
 **DATE:** 07.12.2026
-
+**NAME:** SURJITH D
 **REGISTER NUMBER:** 212223043006
 
 ## **AIM**
